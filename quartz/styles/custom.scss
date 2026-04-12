@@ -1,3 +1,65 @@
 @use "./base.scss";
 
-// put your custom CSS here!
+// Rajzyngier Research — custom styles
+
+// Tighter, more authoritative letter-spacing on headers
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2.4rem;
+}
+
+// Landing page — larger opening statement
+.page-title + p, #quartz-body > article > p:first-of-type {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--darkgray);
+}
+
+// Dividers
+hr {
+  border: none;
+  border-top: 1px solid var(--lightgray);
+  margin: 2rem 0;
+}
+
+// Sidebar title — smaller, uppercase, tracked
+.page-title {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-family: var(--bodyFont);
+  font-weight: 600;
+}
+
+// Links — pink underline on hover only
+a {
+  text-decoration: none;
+  &:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--secondary);
+  }
+}
+
+// Graph node colour
+.graph-outer {
+  border-radius: 4px;
+}
+
+// Clean up content meta (dates etc)
+.content-meta {
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+
+// Footer
+footer {
+  font-size: 0.8rem;
+  color: var(--gray);
+  letter-spacing: 0.04em;
+}
